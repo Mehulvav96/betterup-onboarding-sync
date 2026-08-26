@@ -1,0 +1,9 @@
+{
+  "event_id": "ashby_wh_4412",
+  "type": "hire.updated",
+  "person_id": "P-0001",
+  "source": "ashby",
+  "field": "location",
+  "old_value": "London",
+  "new_value": "New York"
+}

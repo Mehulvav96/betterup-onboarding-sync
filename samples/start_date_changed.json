@@ -1,0 +1,9 @@
+{
+  "event_id": "ashby_wh_4411",
+  "type": "hire.updated",
+  "person_id": "P-0001",
+  "source": "ashby",
+  "field": "start_date",
+  "old_value": "2026-09-08",
+  "new_value": "2026-09-15"
+}

@@ -1,0 +1,22 @@
+{
+  "workday": {
+    "start_date": { "field": "HireDate" },
+    "legal_name": { "field": "LegalName" },
+    "preferred_name": { "field": "PreferredName" },
+    "location": { "field": "Location" }
+  },
+  "okta": {
+    "start_date": { "field": "startDate" },
+    "legal_name": { "field": "displayName" },
+    "preferred_name": { "field": "firstName" }
+  },
+  "expoit": {
+    "start_date": { "field": "ship_by", "transform": "minus_days", "days": 5 },
+    "legal_name": { "field": "recipient_name" },
+    "location": { "field": "ship_to" }
+  },
+  "tracker": {
+    "start_date": { "field": "cohort_week" },
+    "legal_name": { "field": "name" }
+  }
+}

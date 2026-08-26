@@ -1,0 +1,5 @@
+{
+  "max_attempts": 3,
+  "backoff_seconds": 0.3,
+  "sqlite_path": "data/sync.db"
+}
